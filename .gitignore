@@ -1,0 +1,40 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/*.jks
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Web
+web/*.js.map
+
+# macOS
+.DS_Store
+
+# Firebase sensitive files (uncomment if you want to keep them private)
+# android/app/google-services.json
+# lib/firebase_options.dart
+
+# VS Code
+.vscode/
+
+# Windows
+windows/flutter/ephemeral/

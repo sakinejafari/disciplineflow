@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="DisciplineFlow - Master your focus, achieve your goals">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- ========== iOS ========== -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="DisciplineFlow">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- ========== Favicon ========== -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>DisciplineFlow</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- ========== 🔥 Firebase SDK ========== -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-analytics-compat.js"></script>
+  
+  <!-- ========== 🔥 Firebase Configuration ========== -->
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSy...",
+      authDomain: "planner.firebaseapp.com",
+      projectId: "planner",
+      storageBucket: "planner.firebasestorage.app",
+      messagingSenderId: "...",
+      appId: "1:...:web:...",
+      measurementId: "G-..."
+    };
+    
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+    firebase.analytics();
+  </script>
+</head>
+<body>
+  <!-- ========== Loading Screen ========== -->
+  <div id="loading" style="display: flex; justify-content: center; align-items: center; height: 100vh; background: linear-gradient(135deg, #FFB5C2 0%, #D4A5FF 100%);">
+    <div style="text-align: center; color: #4A4A6A;">
+      <h1 style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 20px; color: #4A4A6A;">DisciplineFlow</h1>
+      <div style="width: 50px; height: 50px; border: 5px solid rgba(74, 74, 106, 0.2); border-top-color: #6C63FF; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto;"></div>
+    </div>
+  </div>
+  <style>
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    window.addEventListener('flutter-first-frame', function() {
+      document.getElementById('loading').style.display = 'none';
+    });
+  </script>
+</body>
+</html>
